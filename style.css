@@ -1,0 +1,29 @@
+p:first-child{
+    background-color: yellow;
+    color:red;
+}
+div p{
+       margin: 25px;
+    border: 100px;
+    text-align: center;
+    background-color:blue;
+    color:white
+ 
+}
+h1{
+    margin: 76;
+    border: 300px;
+    text-align:center;
+    background-color:yellowgreen
+}
+body{
+    background-color: aqua;
+}
+div >a{
+    border: 100px;
+text-decoration: double;
+color:blueviolet
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
